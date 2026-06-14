@@ -115,11 +115,11 @@ Building and maintaining web applications that solve real operational business n
 
 ## 🤝 Connect With Me
 
-📧 Email: [your-email@example.com](mailto:your-email@example.com)
+📧 Email: [ilhamhakiki2304@gmail.com](mailto:ilhamhakiki2304@gmail.com)
 
-💼 LinkedIn: https://linkedin.com/in/your-profile
+💼 LinkedIn: [https://linkedin.com/in/your-profile](https://www.linkedin.com/in/muhammad-ilham-hakiki-89339a240/)
 
-🌐 Portfolio: Coming Soon
+🌐 Portfolio: https://muhammadilhamhakiki.netlify.app/ & https://mhilhamhakiki-portfolio.netlify.app/
 
 ---
 
